@@ -30,7 +30,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 body{font:500 15px/1.55 var(--body);color:var(--ink);background:var(--bg);
   background-image:radial-gradient(900px 520px at 50% -120px,#DDEFD6 0,transparent 70%);}
 a{color:inherit;text-decoration:none}
-img{display:block;max-width:100%}
+img{display:block;max-width:100%;height:auto}
 .wrap{max-width:480px;margin:0 auto;padding:0 18px 40px;position:relative;overflow:hidden}
 
 /* top */
@@ -80,7 +80,7 @@ h1 span+span{color:var(--green);font-size:1.25em}
 .btn svg{width:22px;height:22px;flex:none}
 .cta{margin-top:20px}
 .links{display:grid;gap:10px;margin-top:12px}
-.ln{display:flex;align-items:center;gap:14px;background:#fff;border:1px solid var(--line);border-radius:18px;padding:12px 14px;font-weight:600}
+.ln{text-align:left;display:flex;align-items:center;gap:14px;background:#fff;border:1px solid var(--line);border-radius:18px;padding:12px 14px;font-weight:600}
 .ln .ic{width:40px;height:40px;border-radius:12px;background:var(--mint);display:grid;place-items:center;flex:none}
 .ln .ic svg{width:20px;height:20px;color:var(--deep)}
 .ln small{display:block;font-weight:500;font-size:12px;color:var(--muted)}
@@ -127,6 +127,8 @@ h2 em{font-style:normal;color:var(--green)}
 .warn{display:flex;gap:12px;align-items:flex-start;margin-top:14px;background:#FFF8E6;border:1px solid #F3E2B3;border-radius:16px;padding:12px 14px;font-size:13px}
 .warn i{font-style:normal;font-size:18px}
 
+.aph{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:22px;margin-bottom:18px;background:var(--mint)}
+.fph{position:relative;width:62%;margin:-8px auto 16px;border-radius:24px;aspect-ratio:4/5;object-fit:cover;box-shadow:0 18px 40px rgba(0,0,0,.25)}
 /* tips */
 .tips{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;margin:18px -18px 0;padding:4px 18px 10px;scrollbar-width:none}
 .tips::-webkit-scrollbar{display:none}
@@ -177,7 +179,7 @@ footer{text-align:center;color:var(--muted);font-size:12px;margin-top:28px}
 
     <div class="arch">
       <div class="bg"></div>
-      <img src="img/hero.webp" alt="Фармацевт Айгерим Маратовна" width="800" height="960">
+      <img src="img/hero.webp" alt="Фармацевт Айгерим Маратовна" width="900" height="1080">
       <div class="tag t1"><span class="d">🩺</span><span data-i18n="tag1">Онлайн кеңес</span></div>
       <div class="tag t2"><span class="d">🚗</span><span data-i18n="tag2">Үйге жеткізу</span></div>
     </div>
@@ -246,6 +248,7 @@ footer{text-align:center;color:var(--muted);font-size:12px;margin-top:28px}
 
   <section class="rv">
     <div class="about">
+      <img class="aph" src="img/about.webp" alt="Фармацевт Айгерим Маратовна" width="800" height="1000" loading="lazy">
       <span class="eyebrow" data-i18n="aE">Фармацевт туралы</span>
       <h2 data-i18n="aT">Айгерим <em>Маратовна</em></h2>
       <p class="sub" data-i18n="aP">Фармацевт, Dina Pharma жеке кәсіпкері. Instagram-да дәрілер туралы пайдалы кеңестер беремін және дәріні дұрыс таңдауға көмектесемін.</p>
@@ -283,6 +286,7 @@ footer{text-align:center;color:var(--muted);font-size:12px;margin-top:28px}
   </section>
 
   <div class="final rv">
+    <img class="fph" src="img/sit.webp" alt="" width="800" height="1000" loading="lazy">
     <h2 data-i18n="fT">Дәріні өз бетіңізше таңдамаңыз</h2>
     <p data-i18n="fP">Фармацевтке жазыңыз — кеңес беріп, дәріні үйіңізге жеткіземіз</p>
     <a class="btn btn-lime js-wa" href="https://wa.me/77057234049" target="_blank" rel="noopener" data-i18n="wa">WhatsApp-қа жазыңыз</a>
