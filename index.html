@@ -109,7 +109,43 @@ h2 em{font-style:normal;color:var(--green)}
 .st .n{width:38px;height:38px;border-radius:50%;background:var(--deep);color:#fff;font:800 16px/38px var(--display);text-align:center;flex:none}
 .st b{display:block;font-size:15px}
 .st p{font-size:13px;color:var(--muted);margin-top:2px}
-.phone{margin:18px auto 0;width:78%;border-radius:30px;overflow:hidden;box-shadow:0 24px 50px rgba(15,91,58,.25)}
+.phone{margin:22px auto 0;width:min(300px,84%);background:#111;border-radius:46px;padding:10px;position:relative;
+  box-shadow:0 0 0 2px #2a2a2a,0 0 0 4px #c9d3cc,0 30px 60px rgba(15,91,58,.32),inset 0 0 0 1px #333}
+.phone::before,.phone::after{content:"";position:absolute;left:-6px;width:3px;border-radius:2px;background:#bfc9c2}
+.phone::before{top:110px;height:44px}.phone::after{top:165px;height:44px}
+.scr{position:relative;border-radius:37px;overflow:hidden;background:#E9F1E3;display:flex;flex-direction:column;height:560px;font-family:-apple-system,"SF Pro Text","Segoe UI",Roboto,var(--body)}
+.island{position:absolute;top:9px;left:50%;translate:-50% 0;width:92px;height:26px;border-radius:20px;background:#000;z-index:3}
+.sbar{display:flex;justify-content:space-between;align-items:center;padding:12px 24px 6px;background:var(--deep);color:#fff;font:600 13px/1 inherit}
+.sbar .r{display:flex;gap:5px;align-items:center;font-size:11px}
+.sbar .bat{width:22px;height:11px;border:1.5px solid #fff;border-radius:3px;position:relative;padding:1px}
+.sbar .bat i{display:block;height:100%;width:80%;background:#fff;border-radius:1px}
+.whead{display:flex;align-items:center;gap:9px;padding:8px 12px 10px;background:var(--deep);color:#fff}
+.whead .av{width:34px;height:34px;border-radius:50%;background:linear-gradient(135deg,#dfeadb,#b9d3b1);display:grid;place-items:center;color:var(--deep);font:700 14px/1 inherit;flex:none}
+.whead b{display:block;font:600 14.5px/1.15 inherit}
+.whead small{font-size:11px;opacity:.75}
+.whead .ac{margin-left:auto;display:flex;gap:14px;opacity:.95}
+.whead svg{width:18px;height:18px}
+.chat{flex:1;overflow:hidden;padding:10px 9px 6px;display:flex;flex-direction:column;justify-content:flex-end;gap:6px;
+  background-color:#E3EEDC;background-image:radial-gradient(rgba(15,91,58,.07) 1.2px,transparent 1.3px);background-size:14px 14px}
+.day{align-self:center;background:#F4F8F1;color:#5d6f63;font-size:10.5px;padding:3px 9px;border-radius:7px;box-shadow:0 1px 1px rgba(0,0,0,.06)}
+.msg{max-width:84%;padding:6px 8px 5px 9px;border-radius:10px;font-size:12px;line-height:1.38;color:#111b21;position:relative;box-shadow:0 1px .5px rgba(0,0,0,.12)}
+.msg.in{align-self:flex-start;background:#fff;border-top-left-radius:2px}
+.msg.out{align-self:flex-end;background:#D9F7C8;border-top-right-radius:2px}
+.msg .tm{float:right;margin:5px 0 -3px 8px;font-size:9.5px;color:#667781;display:inline-flex;align-items:center;gap:2px}
+.msg.out .tm svg{width:14px;height:9px;color:#34B7F1}
+.typing{align-self:flex-start;background:#fff;border-radius:10px;border-top-left-radius:2px;padding:9px 11px;display:none;gap:3px;box-shadow:0 1px .5px rgba(0,0,0,.12)}
+.typing i{width:6px;height:6px;border-radius:50%;background:#9aa7a0;animation:tp 1s infinite}
+.typing i:nth-child(2){animation-delay:.15s}.typing i:nth-child(3){animation-delay:.3s}
+@keyframes tp{30%{transform:translateY(-3px);opacity:1}0%,60%,100%{opacity:.5}}
+.wbar{display:flex;align-items:center;gap:6px;padding:6px 8px 16px;background:transparent}
+.wbar .inp{flex:1;display:flex;align-items:center;gap:8px;background:#fff;border-radius:22px;padding:8px 11px;color:#8696a0;font-size:12px}
+.wbar .inp svg{width:17px;height:17px;flex:none}
+.wbar .mic{width:36px;height:36px;border-radius:50%;background:var(--green);display:grid;place-items:center;color:#fff;flex:none}
+.wbar .mic svg{width:17px;height:17px}
+.home{position:absolute;bottom:6px;left:50%;translate:-50% 0;width:100px;height:4px;border-radius:3px;background:#111;opacity:.8}
+.js .chat .msg{opacity:0;transform:translateY(8px) scale(.98);transition:opacity .35s ease,transform .35s ease}
+.chat .msg.show{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.js .chat .msg{opacity:1;transform:none;transition:none}}
 
 /* features */
 .feats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:18px}
@@ -238,7 +274,41 @@ footer{text-align:center;color:var(--muted);font-size:12px;margin-top:28px}
       <div class="st"><span class="n">2</span><div><b data-i18n="s2">Фармацевт кеңес береді</b><p data-i18n="s2p">Дәріні, дозасын және қабылдау тәртібін түсіндіреді</p></div></div>
       <div class="st"><span class="n">3</span><div><b data-i18n="s3">Дәріні үйге жеткіземіз</b><p data-i18n="s3p">Ақтөбе қаласы бойынша — сіз сауығуды ойлаңыз, жеткізуді бізге қалдырыңыз</p></div></div>
     </div>
-    <div class="phone"><img src="img/chat.webp" alt="WhatsApp-тағы кеңес мысалы" width="390" height="750" loading="lazy"></div>
+    <div class="phone" aria-label="WhatsApp-тағы кеңес мысалы">
+      <div class="scr">
+        <span class="island"></span>
+        <div class="sbar"><span>11:24</span><span class="r">LTE <span class="bat"><i></i></span></span></div>
+        <div class="whead">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg>
+          <span class="av">П</span>
+          <span><b data-i18n="mP">Пациент</b><small data-i18n="mOn">онлайн</small></span>
+          <span class="ac">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 7a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2zm14 3 4-3v10l-4-3z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="5" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="12" cy="19" r="2"/></svg>
+          </span>
+        </div>
+        <div class="chat">
+          <span class="day" data-i18n="mDay">Бүгін</span>
+          <div class="msg in"><span data-i18n="m1">Сәлеметсіз бе! 👋<br>Балама суық тиіп, жөтеліп жүр. Қандай дәрі алсам болады? Кеңес беріңізші 🙏</span><span class="tm">11:20</span></div>
+          <div class="msg out"><span data-i18n="m2">Сәлеметсіз бе! Баланың жасын, салмағын және белгілерін жазыңызшы — дұрыс дәріні таңдап берейін 💊</span><span class="tm">11:21<svg viewBox="0 0 16 10" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m1 5.5 3 3L10.5 1.5M6.5 8.5l1 0L14.5 1.5"/></svg></span></div>
+          <div class="msg in"><span data-i18n="m3">5 жаста, 18 кг. Температурасы 37,8. Дәріні үйге жеткізіп бере аласыз ба? 🙂</span><span class="tm">11:22</span></div>
+          <div class="msg out"><span data-i18n="m4">Әрине! Кеңес беріп, дәріні үйіңізге жеткізіп береміз 🚚✅</span><span class="tm">11:23<svg viewBox="0 0 16 10" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m1 5.5 3 3L10.5 1.5M6.5 8.5l1 0L14.5 1.5"/></svg></span></div>
+          <div class="msg in"><span data-i18n="m5">Рахмет! Онда күтемін 🤍</span><span class="tm">11:24</span></div>
+          <div class="typing" aria-hidden="true"><i></i><i></i><i></i></div>
+        </div>
+        <div class="wbar">
+          <span class="inp">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M8.5 14.5a4.5 4.5 0 0 0 7 0" stroke-linecap="round"/><circle cx="9" cy="10" r="1" fill="currentColor"/><circle cx="15" cy="10" r="1" fill="currentColor"/></svg>
+            <span data-i18n="mIn" style="flex:1">Хабарлама</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="m20 11-8.5 8.5a5 5 0 0 1-7-7L13 4a3.3 3.3 0 0 1 4.7 4.7l-8.5 8.5a1.7 1.7 0 0 1-2.4-2.4L14.5 7"/></svg>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg>
+          </span>
+          <span class="mic"><svg viewBox="0 0 24 24" fill="currentColor"><rect x="9" y="3" width="6" height="12" rx="3"/><path d="M5 11a7 7 0 0 0 14 0h-2a5 5 0 0 1-10 0zm6 7h2v3h-2z"/></svg></span>
+        </div>
+        <span class="home"></span>
+      </div>
+    </div>
     <div class="feats">
       <div class="ft"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><b data-i18n="f1">Уақытыңыз үнемделеді</b></div>
       <div class="ft"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.6-7 10-7 10Z"/></svg></div><b data-i18n="f2">Денсаулыққа қамқорлық</b></div>
@@ -319,7 +389,13 @@ const T={ru:{
   k6:"Важно",t6:"Главная ошибка во время болезни",t6p:"Почему нельзя лечиться самостоятельно",
   cE:"Контакты",cT:"Свяжитесь <em>с нами</em>",ck1:"Телефон / WhatsApp",ck2:"Город",ck2s:"Актобе — доставка по городу",
   fT:"Не выбирайте лекарства сами",fP:"Напишите фармацевту — проконсультируем и доставим лекарства домой",
-  disc:"Информация на сайте не заменяет консультацию врача."
+  disc:"Информация на сайте не заменяет консультацию врача.",
+  mP:"Пациент",mOn:"в сети",mDay:"Сегодня",mIn:"Сообщение",
+  m1:"Здравствуйте! 👋<br>Ребёнок простыл, кашляет. Какое лекарство можно купить? Подскажите, пожалуйста 🙏",
+  m2:"Здравствуйте! Напишите возраст, вес и симптомы ребёнка — подберу правильное лекарство 💊",
+  m3:"5 лет, 18 кг. Температура 37,8. Можете доставить лекарство домой? 🙂",
+  m4:"Конечно! Проконсультируем и доставим лекарство к вам домой 🚚✅",
+  m5:"Спасибо! Тогда жду 🤍"
 }};
 const MSG={kz:"Сәлеметсіз бе! Фармацевттен кеңес алғым келеді.",ru:"Здравствуйте! Хочу получить консультацию фармацевта."};
 const MSGO={kz:"Сәлеметсіз бе! Дәріге тапсырыс бергім келеді (Ақтөбе).",ru:"Здравствуйте! Хочу заказать лекарства с доставкой (Актобе)."};
@@ -337,6 +413,12 @@ function setLang(l){
 }
 document.querySelectorAll(".lang button").forEach(b=>b.addEventListener("click",()=>setLang(b.dataset.lang)));
 let start="kz";try{start=localStorage.getItem("lang")||"kz"}catch(e){}setLang(start);
+document.documentElement.classList.add("js");
+(function(){const chat=document.querySelector(".chat");if(!chat)return;const ms=[...chat.querySelectorAll(".msg")],ty=chat.querySelector(".typing");
+ const reduce=matchMedia("(prefers-reduced-motion:reduce)").matches;
+ if(reduce){ms.forEach(m=>m.classList.add("show"));return}
+ const run=async()=>{for(const m of ms){if(m.classList.contains("in")){ty.style.display="flex";chat.insertBefore(ty,m);await new Promise(r=>setTimeout(r,900));ty.style.display="none"}m.classList.add("show");await new Promise(r=>setTimeout(r,650))}};
+ const o=new IntersectionObserver(e=>{if(e[0].isIntersecting){o.disconnect();run()}},{threshold:.35});o.observe(chat)})();
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.12});
 document.querySelectorAll(".rv").forEach(el=>io.observe(el));
 </script>
