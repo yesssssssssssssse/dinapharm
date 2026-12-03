@@ -168,11 +168,17 @@ h2 em{font-style:normal;color:var(--green)}
 /* tips */
 .tips{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;margin:18px -18px 0;padding:4px 18px 10px;scrollbar-width:none}
 .tips::-webkit-scrollbar{display:none}
-.tip{flex:0 0 72%;scroll-snap-align:start;background:linear-gradient(160deg,#fff,#EEF6EA);border:1px solid var(--line);border-radius:22px;padding:16px;display:flex;flex-direction:column;min-height:170px}
+.tip{flex:0 0 62%;scroll-snap-align:start;background:#fff;border:1px solid var(--line);border-radius:22px;overflow:hidden;display:flex;flex-direction:column}
+.tc{position:relative;display:block;aspect-ratio:4/5;background:var(--mint)}
+.tc img{width:100%;height:100%;object-fit:cover}
+.tc::after{content:"";position:absolute;inset:auto 0 0;height:30%;background:linear-gradient(transparent,rgba(0,0,0,.25))}
+.pl{position:absolute;top:10px;right:10px;width:30px;height:30px;border-radius:50%;background:rgba(255,255,255,.9);color:var(--deep);display:grid;place-items:center;z-index:1}
+.pl svg{width:14px;height:14px;margin-left:2px}
+.tb{display:flex;flex-direction:column;flex:1;padding:12px 14px 14px}
 .tip .k{font:700 10px/1 var(--body);letter-spacing:.12em;text-transform:uppercase;color:var(--green)}
-.tip b{font:800 16px/1.2 var(--display);margin-top:10px}
-.tip p{font-size:12.5px;color:var(--muted);margin-top:6px}
-.tip .go{margin-top:auto;padding-top:12px;font-size:12px;font-weight:700;color:var(--deep);display:flex;align-items:center;gap:6px}
+.tip b{font:800 14.5px/1.22 var(--display);margin-top:8px}
+.tip p{font-size:12px;color:var(--muted);margin-top:5px}
+.tip .go{margin-top:auto;padding-top:10px;font-size:12px;font-weight:700;color:var(--deep);display:flex;align-items:center;gap:6px}
 
 /* contacts */
 .cont{display:grid;gap:10px;margin-top:18px}
@@ -334,12 +340,12 @@ footer{text-align:center;color:var(--muted);font-size:12px;margin-top:28px}
     <span class="eyebrow" data-i18n="tE">Пайдалы кеңестер</span>
     <h2 data-i18n="tT">Instagram-дағы <em>видеолар</em></h2>
     <div class="tips">
-      <a class="tip" href="https://www.instagram.com/reel/DgZzDdBot7x/" target="_blank" rel="noopener"><span class="k" data-i18n="k1">Тұмау</span><b data-i18n="t1">Алғашқы 48 сағатты өткізіп алмаңыз</b><p data-i18n="t1p">Флукап, Энфлувир — вирусқа қарсы ем қашан тиімді</p><span class="go"><span data-i18n="watch">Көру</span> →</span></a>
-      <a class="tip" href="https://www.instagram.com/p/DgfNJ4AiLzp/" target="_blank" rel="noopener"><span class="k" data-i18n="k2">Салыстыру</span><b data-i18n="t2">Флукап, Энфлувир, Флувир — айырмашылығы неде?</b><p data-i18n="t2p">Саудалық атауына емес, әсер етуші заты мен дозасына қараңыз</p><span class="go"><span data-i18n="watch">Көру</span> →</span></a>
-      <a class="tip" href="https://www.instagram.com/reel/DgU11UcoErj/" target="_blank" rel="noopener"><span class="k" data-i18n="k3">Балаларға</span><b data-i18n="t3">Виферон мен Цефекон — шатастырмаңыз</b><p data-i18n="t3p">Екеуі де суппозиторий, бірақ мақсаты әртүрлі</p><span class="go"><span data-i18n="watch">Көру</span> →</span></a>
-      <a class="tip" href="https://www.instagram.com/reel/DgUYVeSIOp3/" target="_blank" rel="noopener"><span class="k" data-i18n="k4">Миф</span><b data-i18n="t4">Қымбат дәрі әрқашан тиімді ме?</b><p data-i18n="t4p">Бағасына емес, құрамына қараңыз</p><span class="go"><span data-i18n="watch">Көру</span> →</span></a>
-      <a class="tip" href="https://www.instagram.com/reel/DgXTMDFIzTG/" target="_blank" rel="noopener"><span class="k" data-i18n="k5">Мұрын</span><b data-i18n="t5">Мұрын бітелсе не істеу керек?</b><p data-i18n="t5p">Тұзды ерітіндімен шаю — қарапайым тәсіл</p><span class="go"><span data-i18n="watch">Көру</span> →</span></a>
-      <a class="tip" href="https://www.instagram.com/reel/Df1xDgCIKNV/" target="_blank" rel="noopener"><span class="k" data-i18n="k6">Маңызды</span><b data-i18n="t6">Ауырған кездегі ең үлкен қателік</b><p data-i18n="t6p">Неге өз бетіңізше емделуге болмайды</p><span class="go"><span data-i18n="watch">Көру</span> →</span></a>
+      <a class="tip" href="https://www.instagram.com/reel/DgZzDdBot7x/" target="_blank" rel="noopener"><span class="tc"><img src="img/tip_DgZzDdBot7x.webp" alt="" width="480" height="600" loading="lazy"><span class="pl"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span></span><span class="tb"><span class="k" data-i18n="k1">Тұмау</span><b data-i18n="t1">Алғашқы 48 сағатты өткізіп алмаңыз</b><p data-i18n="t1p">Флукап, Энфлувир — вирусқа қарсы ем қашан тиімді</p><span class="go"><span data-i18n="watch">Көру</span> →</span></span></a>
+      <a class="tip" href="https://www.instagram.com/p/DgfNJ4AiLzp/" target="_blank" rel="noopener"><span class="tc"><img src="img/tip_DgfNJ4AiLzp.webp" alt="" width="480" height="600" loading="lazy"></span><span class="tb"><span class="k" data-i18n="k2">Салыстыру</span><b data-i18n="t2">Флукап, Энфлувир, Флувир — айырмашылығы неде?</b><p data-i18n="t2p">Саудалық атауына емес, әсер етуші заты мен дозасына қараңыз</p><span class="go"><span data-i18n="watch">Көру</span> →</span></span></a>
+      <a class="tip" href="https://www.instagram.com/reel/DgU11UcoErj/" target="_blank" rel="noopener"><span class="tc"><img src="img/tip_DgU11UcoErj.webp" alt="" width="480" height="600" loading="lazy"><span class="pl"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span></span><span class="tb"><span class="k" data-i18n="k3">Балаларға</span><b data-i18n="t3">Виферон мен Цефекон — шатастырмаңыз</b><p data-i18n="t3p">Екеуі де суппозиторий, бірақ мақсаты әртүрлі</p><span class="go"><span data-i18n="watch">Көру</span> →</span></span></a>
+      <a class="tip" href="https://www.instagram.com/reel/DgUYVeSIOp3/" target="_blank" rel="noopener"><span class="tc"><img src="img/tip_DgUYVeSIOp3.webp" alt="" width="480" height="600" loading="lazy"><span class="pl"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span></span><span class="tb"><span class="k" data-i18n="k4">Миф</span><b data-i18n="t4">Қымбат дәрі әрқашан тиімді ме?</b><p data-i18n="t4p">Бағасына емес, құрамына қараңыз</p><span class="go"><span data-i18n="watch">Көру</span> →</span></span></a>
+      <a class="tip" href="https://www.instagram.com/reel/DgXTMDFIzTG/" target="_blank" rel="noopener"><span class="tc"><img src="img/tip_DgXTMDFIzTG.webp" alt="" width="480" height="600" loading="lazy"><span class="pl"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span></span><span class="tb"><span class="k" data-i18n="k5">Мұрын</span><b data-i18n="t5">Мұрын бітелсе не істеу керек?</b><p data-i18n="t5p">Тұзды ерітіндімен шаю — қарапайым тәсіл</p><span class="go"><span data-i18n="watch">Көру</span> →</span></span></a>
+      <a class="tip" href="https://www.instagram.com/reel/Df1xDgCIKNV/" target="_blank" rel="noopener"><span class="tc"><img src="img/tip_Df1xDgCIKNV.webp" alt="" width="480" height="600" loading="lazy"><span class="pl"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span></span><span class="tb"><span class="k" data-i18n="k6">Маңызды</span><b data-i18n="t6">Ауырған кездегі ең үлкен қателік</b><p data-i18n="t6p">Неге өз бетіңізше емделуге болмайды</p><span class="go"><span data-i18n="watch">Көру</span> →</span></span></a>
     </div>
   </section>
 
